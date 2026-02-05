@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>DNSSettings</key>
+            <dict>
+                <key>DNSProtocol</key>
+                <string>HTTPS</string>
+                <key>ServerURL</key>
+                <string>https://1.1.1.1/dns-query</string>
+            </dict>
+            <key>PayloadDescription</key>
+            <string>Cấu hình DNS over HTTPS sử dụng Cloudflare 1.1.1.1 - nhanh, riêng tư và an toàn. Áp dụng cho tất cả kết nối (Wi-Fi + Cellular nếu profile được cài đúng).</string>
+            <key>PayloadDisplayName</key>
+            <string>Cloudflare DNS - Khoi ios (DoH)</string>
+            <key>PayloadIdentifier</key>
+            <string>com.cloudflare.doh.khoi</string>
+            <key>PayloadType</key>
+            <string>com.apple.dnsSettings.managed</string>
+            <key>PayloadUUID</key>
+            <string>12345678-9ABC-DEF0-1234-56789ABCDEF0</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+        </dict>
+    </array>
+    <key>PayloadDisplayName</key>
+    <string>Khoi IOS - Cloudfare DNS</string>
+    <key>PayloadIdentifier</key>
+    <string>khoidns.cloudflare.doh.2026</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>87654321-FEDC-BA09-8765-4321FEDCBA09</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
